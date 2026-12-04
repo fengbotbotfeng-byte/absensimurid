@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SRMS - Sistem Absensi Siswa</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<aside id="side"><h1>🎓 SRMS</h1><nav id="nav"></nav></aside>
+<div id="main">
+<header id="top"><button id="burger" aria-label="Menu">☰</button>
+<input type="search" placeholder="Cari siswa..." id="q" aria-label="Cari">
+<select id="role" aria-label="Peran"><option value="admin">Admin</option><option value="guru">Guru</option><option value="siswa">Siswa</option></select>
+<span id="who"></span></header>
+<main id="view"></main></div>
+<div id="toasts"></div><div id="load"><i></i></div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="data.js"></script><script src="script.js"></script>
+</body></html>
